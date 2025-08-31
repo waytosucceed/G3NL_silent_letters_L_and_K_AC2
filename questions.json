@@ -1,0 +1,218 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Hear the word and find out if the letter L in this word is silent or not",
+    "Q_sound": "./sound/claim.mp3",
+    "options": [
+      { "text": "Silent", "audio": "" },
+      { "text": "Not silent", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Hear the word and find out if the letter L in this word is silent or not",
+    "Q_sound": "./sound/talk.mp3",
+    "options": [
+      { "text": "Silent", "audio": "" },
+      { "text": "Not silent", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Hear the word and find out if the letter L in this word is silent or not",
+    "Q_sound": "./sound/clock.mp3",
+    "options": [
+      { "text": "Silent", "audio": "" },
+      { "text": "Not silent", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Hear the word and find out if the letter L in this word is silent or not",
+    "Q_sound": "./sound/calm.mp3",
+    "options": [
+      { "text": "Silent", "audio": "" },
+      { "text": "Not silent", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Hear the word and find out if the letter L in this word is silent or not",
+    "Q_sound": "./sound/could.mp3",
+    "options": [
+      { "text": "Silent", "audio": "" },
+      { "text": "Not silent", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Choose the word in which the letter L is silent.",
+    "Q_sound": "",
+    "options": [
+      { "text": "Call", "audio": "./sound/call.mp3" },
+      { "text": "Bale", "audio": "./sound/bale.mp3" },
+      { "text": "Chalk", "audio": "./sound/chalk.mp3" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Choose the word in which the letter L is silent.",
+    "Q_sound": "",
+    "options": [
+      { "text": "Should", "audio": "./sound/should.mp3" },
+      { "text": "Flute", "audio": "./sound/flute.mp3" },
+      { "text": "Tile", "audio": "./sound/tile.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Choose the word in which the letter L is silent.",
+    "Q_sound": "",
+    "options": [
+      { "text": "Cable", "audio": "./sound/cable.mp3" },
+      { "text": "Stable", "audio": "./sound/stable.mp3" },
+      { "text": "Folk", "audio": "./sound/folk.mp3" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Pick the correct word:<br> We sat by the ___ and roasted marshmallows.",
+    "Q_sound": "",
+    "options": [
+      { "text": "fire", "audio": "" },
+      { "text": "fir", "audio": "" },
+      { "text": "fan", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Choose the word that has a silent e:<br> I want to ___ my hands after painting.",
+    "Q_sound": "",
+    "options": [
+      { "text": "wip", "audio": "./sound/wip.mp3" },
+      { "text": "wiipe", "audio": "./sound/wiipe.mp3" },
+      { "text": "wipe", "audio": "./sound/wipe.mp3" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Pick the word with a silent 'k' at the start.",
+    "Q_sound": "",
+    "options": [
+      { "text": "knock", "audio": "./sound/knock.mp3" },
+      { "text": "kettle", "audio": "./sound/kettle.mp3" },
+      { "text": "kite", "audio": "./sound/kite.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which word starts with a silent 'k'?",
+    "Q_sound": "",
+    "options": [
+      { "text": "king", "audio": "./sound/king.mp3" },
+      { "text": "key", "audio": "./sound/key.mp3" },
+      { "text": "knife", "audio": "./sound/knife.mp3" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Choose the word that has a silent 'k' at the start.",
+    "Q_sound": "",
+    "options": [
+      { "text": "knee", "audio": "./sound/knee.mp3" },
+      { "text": "kick", "audio": "./sound/kick.mp3" },
+      { "text": "keep", "audio": "./sound/keep.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Pick the word that begins with a silent 'k.'",
+    "Q_sound": "",
+    "options": [
+      { "text": "kind", "audio": "./sound/kind.mp3" },
+      { "text": "knob", "audio": "./sound/knob.mp3" },
+      { "text": "kite", "audio": "./sound/kite.mp3" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Choose the word with a silent 'k.'",
+    "Q_sound": "",
+    "options": [
+      { "text": "knit", "audio": "./sound/knit.mp3" },
+      { "text": "kit", "audio": "./sound/kit.mp3" },
+      { "text": "kite", "audio": "./sound/kite.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "What sound does the 'I' make in 'kite' because of the silent 'E'?",
+    "Q_sound": "",
+    "options": [
+      { "text": "Short 'I' like in 'kit'", "audio": "./sound/kit.mp3" },
+      { "text": "Long 'I' like in 'bike'", "audio": "./sound/bike.mp3" },
+      { "text": "Short 'E' like in 'pet'", "audio": "./sound/pet.mp3" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Choose the word where 'K' is NOT silent:",
+    "Q_sound": "",
+    "options": [
+      { "text": "Kettle", "audio": "./sound/kettle.mp3" },
+      { "text": "Knit", "audio": "./sound/knit.mp3" },
+      { "text": "Knight", "audio": "./sound/knight.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Fill in the blank with the correct spelling: The cat likes to ___ on the sofa.",
+    "Q_sound": "",
+    "options": [
+      { "text": "Nap", "audio": "./sound/nap.mp3" },
+      { "text": "Nape", "audio": "./sound/nape.mp3" },
+      { "text": "Knap", "audio": "./sound/knap.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Which word has both the silent letters 'K' and 'E'?",
+    "Q_sound": "",
+    "options": [
+      { "text": "Kicked", "audio": "./sound/kicked.mp3" },
+      { "text": "Kind", "audio": "./sound/kind.mp3" },
+      { "text": "Knife", "audio": "./sound/knife.mp3" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which word needs a silent 'E' at the end to make the first vowel say its name?",
+    "Q_sound": "",
+    "options": [
+      { "text": "Sid", "audio": "./sound/sid.mp3" },
+      { "text": "Kid", "audio": "./sound/kid.mp3" },
+      { "text": "Lid", "audio": "./sound/lid.mp3" },
+      { "text": "Hit", "audio": "./sound/hit.mp3" }
+    ],
+    "correct": 0
+  }
+]
